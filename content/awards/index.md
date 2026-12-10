@@ -51,7 +51,7 @@ sections:
           meta: '2024 · 2025'
           title: SSRN Top Ten Downloads
         - icon: trophy
-          meta: '2024'
+          meta: '2023'
           title: Faculty Research Output of the Year
           text: Faculty of Business and Law.
         - icon: sparkles

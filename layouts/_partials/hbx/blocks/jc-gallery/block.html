@@ -5,14 +5,15 @@
 {{/* Show any uploaded photo that has no caption entry yet */}}
 {{ range $all }}{{ $name := path.Base .Name }}{{ $found := false }}{{ range $c.items }}{{ if eq .image $name }}{{ $found = true }}{{ end }}{{ end }}{{ if not $found }}{{ $items = $items | append (dict "r" . "caption" "" "meta" "") }}{{ end }}{{ end }}
 {{ with $c.count }}{{ $items = first . $items }}{{ end }}
+{{ $n := len $items }}{{ $feat := and $d.feature_first (eq (mod (add $n 3) 4) 0) }}{{ $cols := cond (eq (mod $n 4) 0) 4 3 }}
 {{ if $items }}
 {{ partial "jc/section_open" (dict "design" $d) }}
   {{ partial "jc/head" (dict "content" $c "center" $d.center) }}
-  <div class="jc-gallery{{ if $d.feature_first }} jc-feat{{ end }}">
+  <div class="jc-gallery{{ if $feat }} jc-feat{{ else if eq $cols 4 }} jc-four{{ end }}">
     {{ range $i, $it := $items }}
       {{ $thumb := $it.r.Fill "800x600 Smart webp q82" }}
       {{ $big := $it.r }}{{ if gt $it.r.Width 1600 }}{{ $big = $it.r.Resize "1600x webp q85" }}{{ end }}
-      <figure class="jc-photo{{ if and (eq $i 0) $d.feature_first }} jc-photo-wide{{ end }}" onclick="jcLightbox('{{ $big.RelPermalink }}', this.querySelector('figcaption') ? this.querySelector('figcaption').innerText : '')">
+      <figure class="jc-photo{{ if and (eq $i 0) $feat }} jc-photo-wide{{ end }}" onclick="jcLightbox('{{ $big.RelPermalink }}', this.querySelector('figcaption') ? this.querySelector('figcaption').innerText : '')">
         <img src="{{ $thumb.RelPermalink }}" alt="{{ $it.caption | default "Photo" }}" loading="lazy" width="800" height="600">
         {{ if or $it.caption $it.meta }}<figcaption>{{ with $it.meta }}<span>{{ . }}</span>{{ end }}{{ $it.caption }}</figcaption>{{ end }}
       </figure>
@@ -22,7 +23,7 @@
 {{ partial "jc/section_close" . }}
 <style>.jc-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .jc-photo { position: relative; margin: 0; border-radius: var(--jc-radius); overflow: hidden; cursor: zoom-in; box-shadow: var(--jc-shadow); background: var(--jc-navy); aspect-ratio: 4/3; }
-.jc-gallery.jc-feat { grid-template-columns: repeat(4, 1fr); }
+.jc-gallery.jc-feat, .jc-gallery.jc-four { grid-template-columns: repeat(4, 1fr); }
 .jc-photo-wide { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
 .jc-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
 .jc-photo:hover img { transform: scale(1.04); }
@@ -35,9 +36,9 @@
 .jc-lb::backdrop { background: rgba(6, 14, 28, .88); }
 .jc-lb img { max-width: 92vw; max-height: 82vh; display: block; border-radius: 10px; margin: 0 auto; }
 .jc-lb p { color: #e8edf5; text-align: center; margin: .8rem 0 0; font-family: var(--jc-sans); }
-@media (max-width: 860px) { .jc-gallery, .jc-gallery.jc-feat { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .jc-gallery, .jc-gallery.jc-feat { grid-template-columns: 1fr; } .jc-photo-wide { grid-column: auto; grid-row: auto; aspect-ratio: 4/3; } }
-.jc-feat .jc-photo:not(.jc-photo-wide) figcaption { font-size: .82rem; padding: 1.6rem .8rem .7rem; }
+@media (max-width: 860px) { .jc-gallery, .jc-gallery.jc-feat, .jc-gallery.jc-four { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .jc-gallery, .jc-gallery.jc-feat, .jc-gallery.jc-four { grid-template-columns: 1fr; } .jc-photo-wide { grid-column: auto; grid-row: auto; aspect-ratio: 4/3; } }
+.jc-feat .jc-photo:not(.jc-photo-wide) figcaption, .jc-four .jc-photo figcaption { font-size: .82rem; padding: 1.6rem .8rem .7rem; }
 </style>
 <dialog id="jc-lb" class="jc-lb" onclick="this.close()"><img alt=""><p></p></dialog>
 <script>
