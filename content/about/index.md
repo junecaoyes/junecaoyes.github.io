@@ -17,7 +17,7 @@ sections:
 
         Her research covers carbon accounting, green supply and value chain management, corporate dynamic green capabilities, integrated reporting and assurance, and new institutional accounting research, and speaks directly to the UN SDGs, standard setters, governments and regulators on carbon reduction and net-zero strategies. She has **59 publications, 46 of them in ABS 4* / ABDC A* / A / Q1 journals**, and is lead author on 94% of them, with outlets including the *Journal of Corporate Finance*, *British Journal of Management*, *The British Accounting Review*, *Journal of Economic Behavior & Organization*, *Energy Economics*, *Journal of Financial Stability* and *Abacus*.
 
-        Before joining Southampton she taught at Curtin University in Australia, where she became the first Fellow of the Higher Education Academy in the accounting discipline, and earlier at Macquarie University. Her teaching is technology-based and SDG-embedded, and has been recognised with university, national-level and professional-body awards.
+        Before joining Southampton she taught at Curtin University in Australia, where she became the first Fellow of the Higher Education Academy in the accounting discipline. Her teaching is technology-based and SDG-embedded, and has been recognised with university, national-level and professional-body awards.
 
         She has secured over AUD 256,000 in research grants in the UK, Australia, China and Indonesia, serves on the editorial boards of leading accounting journals, and is an active PhD supervisor.
       facts:
@@ -59,9 +59,6 @@ sections:
           title: Unit Coordinator and researcher
           org: School of Accounting, Economics and Finance, Curtin University, Australia
           text: Full Fellow of Curtin Academy; Secretary of the Curtin Early and Mid-Career Researcher Network; Research Data Champion.
-        - period: '2018 – 2019'
-          title: Teaching
-          org: Macquarie University, Sydney
     design:
       bg: cream
 

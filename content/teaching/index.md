@@ -74,14 +74,6 @@ sections:
             - Financial Decision Making
             - The Language of Business
         - icon: building-library
-          meta: Macquarie University · 2018 – 2019
-          title: Teaching
-          text: |-
-            - The Fundamentals of Corporate Finance
-            - Research Methodology in Banking and Finance (Master's)
-            - Introduction to Accounting
-            - Introduction to Finance
-        - icon: building-library
           meta: Earlier teaching · 2010 – 2015
           title: Lecturer & teaching assistant
           text: |-
@@ -90,7 +82,7 @@ sections:
             - Tax and Financial Accounting, Huaxia University
             - Corporate Governance and Research Methodology, Chongqing University
     design:
-      columns: 4
+      columns: 3
 
   - block: jc-cards
     content:

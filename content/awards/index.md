@@ -144,10 +144,6 @@ sections:
           title: Fellow of the Higher Education Academy (UK)
           text: The first FHEA in Curtin's accounting discipline; accredited HEA mentor and assessor.
         - icon: banknotes
-          meta: '2016 – 2019'
-          title: Research Excellence Scholarship
-          text: Macquarie University (over AUD 65,000).
-        - icon: banknotes
           meta: '2013 – 2014'
           title: International Scholarship
           text: University of Lausanne (over CHF 33,000).
