@@ -15,29 +15,33 @@ sections:
       items:
         - icon: book-open
           title: The British Accounting Review
-          text: ABS 3 · ABDC A*
+          text: ABS 3* · ABDC A*
         - icon: book-open
           title: Journal of Accounting Literature
-          text: ABS 3 · ABDC A
+          text: ABS 3* · ABDC A
         - icon: book-open
           title: Journal of International Accounting, Auditing and Taxation
-          text: ABS 3 · ABDC A
+          text: ABS 3* · ABDC A
     design:
       columns: 3
 
   - block: jc-cards
     content:
       eyebrow: Editor roles
-      title: Associate & guest editor
+      title: Deputy, associate & guest editor
       items:
         - meta: Specialist Editor, Europe
           title: Journal of Accounting Literature
+          text: ABS 3* · ABDC A
         - meta: Associate Editor
           title: Journal of International Financial Management & Accounting
+          text: ABDC A
         - meta: Associate Editor
           title: Accounting Forum
-        - meta: Associate Editor
+          text: ABS 3* · ABDC A
+        - meta: Deputy Editor
           title: Accounting & Finance
+          text: ABDC A
         - meta: Associate Editor
           title: Accounting Research Journal
         - meta: Lead Guest Editor

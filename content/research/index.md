@@ -42,6 +42,28 @@ sections:
 
   - block: jc-cards
     content:
+      eyebrow: Leadership
+      title: Research leadership & credentials
+      items:
+        - icon: building-library
+          meta: Research Lead
+          title: Centre of Excellence in Sustainability Accounting and Reporting (CESAR)
+          text: Southampton Business School, University of Southampton.
+        - icon: academic-cap
+          meta: Programme Lead
+          title: Three MSc programmes
+          text: MSc Accounting and Management · MSc International Accounting and Accountability · MSc International Accounting and Corporate Governance.
+        - icon: check-badge
+          meta: Professional credentials
+          title: CPA Australia · CA ANZ · FHEA
+          text: Member of CPA Australia and CA ANZ, Fellow of the Higher Education Academy, and a GRI-certified sustainability professional.
+    design:
+      columns: 3
+      accent: true
+      bg: navy
+
+  - block: jc-cards
+    content:
       eyebrow: Current project
       title: Active research
       items:

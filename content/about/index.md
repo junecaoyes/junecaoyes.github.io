@@ -13,11 +13,11 @@ sections:
       eyebrow: Biography
       title: Research, teaching and service
       body: |-
-        Dr June Cao is an Associate Professor in Accounting at the University of Southampton and research lead of the **Centre of Excellence in Sustainability Accounting and Reporting (CESAR)** at Southampton Business School.
+        Dr June Cao is an Associate Professor in Accounting at the University of Southampton. At Southampton Business School she is **Research Lead of the Centre of Excellence in Sustainability Accounting and Reporting (CESAR)** and **Programme Lead of the MSc Accounting and Management, MSc International Accounting and Accountability and MSc International Accounting and Corporate Governance**. She is a member of CPA Australia and CA ANZ, a Fellow of the Higher Education Academy (FHEA) and a GRI-certified sustainability professional.
 
         Her research covers carbon accounting, green supply and value chain management, corporate dynamic green capabilities, integrated reporting and assurance, and new institutional accounting research. She uses advanced empirical methods to study global problems from multidisciplinary perspectives, and more than 93% of her work appears in ABS 4* / ABDC A* / A / Q1 journals, including the *Journal of Corporate Finance*, *British Journal of Management*, *The British Accounting Review*, *Journal of Economic Behavior & Organization*, *Energy Economics*, *Journal of Financial Stability* and *Abacus*.
 
-        Her teaching is technology-based and embeds the UN Sustainable Development Goals, preparing students as reflective practitioners and industry-ready global citizens. She leads three MSc programmes at Southampton Business School.
+        Her teaching is technology-based and embeds the UN Sustainable Development Goals, preparing students as reflective practitioners and industry-ready global citizens.
 
         She has secured research grants in Australia, China, Indonesia and the UK, and her research and teaching have been recognised with numerous university, faculty and professional awards.
       facts:
