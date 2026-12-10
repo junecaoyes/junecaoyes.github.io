@@ -121,6 +121,33 @@ sections:
       feature_first: true
       bg: cream
 
+  - block: jc-cards
+    content:
+      eyebrow: In the news
+      title: News & highlights
+      items:
+        - image: news/teaching-excellence-2022.jpg
+          meta: '2022 · Curtin University'
+          title: Award for Teaching Excellence
+          text: Recognised among Curtin's teaching excellence award recipients.
+        - image: news/curtin-academy-2023.jpg
+          meta: '2023 · Curtin University'
+          title: Inducted into Curtin Academy
+          text: Named an Associate Fellow of Curtin Academy at the Curtin Awards for Excellence and Innovation in Teaching.
+        - image: news/sdg-grants-2023.jpg
+          meta: '2023 · Faculty of Business and Law'
+          title: Two SDG start-up grants
+          text: Funded projects on sustainability disclosure in Indonesia and on green supply chain management.
+        - image: news/saef-colloquium-2021.jpg
+          meta: '2021 · Curtin University'
+          title: Research colloquium presentation
+          text: Presenting research on Guaranteed Employees Stock Purchase against Loss programs.
+      button:
+        text: All awards & news
+        url: /awards/
+    design:
+      columns: 4
+
   - block: jc-cta
     content:
       eyebrow: Now recruiting
