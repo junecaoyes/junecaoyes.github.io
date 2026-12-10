@@ -8,6 +8,29 @@ sections:
       title: Awards & honours
       text: Research, teaching and professional recognition.
 
+  - block: jc-gallery
+    content:
+      eyebrow: Gallery
+      title: Recognition in pictures
+      items:
+        - image: f2a23966ec2842acd6836d0f9e4a188f.png
+          meta: AFAANZ Conference 2024
+          caption: Panellist at the AFAANZ annual conference
+        - image: aab9f1b5cfd04a9bb2fd45008cb44aa6.png
+          meta: 2023 · Curtin University
+          caption: Research Output of the Year Award, Faculty of Business and Law
+        - image: 83870bcf393d2fe4b8fd03e86cff57ed.jpg
+          meta: 2024 · Curtin University
+          caption: Teaching and learning awards ceremony
+        - image: 865013842b37dee1c36ac75a56e01ad9.jpg
+          meta: Conference presentation
+          caption: Presenting research on customer carbon emissions and supplier trade credit
+        - image: 0e89417a497c5784635d021cf60e2bfc.jpg
+          meta: AFAANZ Conference 2024
+          caption: Speaking on teaching philosophy and practice
+    design:
+      feature_first: true
+
   - block: jc-cards
     content:
       eyebrow: Research

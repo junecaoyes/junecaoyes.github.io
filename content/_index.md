@@ -92,6 +92,33 @@ sections:
       accent: true
       bg: navy
 
+  - block: jc-gallery
+    content:
+      eyebrow: Moments
+      title: Awards, talks & conferences
+      items:
+        - image: f2a23966ec2842acd6836d0f9e4a188f.png
+          meta: AFAANZ Conference 2024
+          caption: Panellist at the AFAANZ annual conference
+        - image: aab9f1b5cfd04a9bb2fd45008cb44aa6.png
+          meta: 2023 · Curtin University
+          caption: Research Output of the Year Award, Faculty of Business and Law
+        - image: 83870bcf393d2fe4b8fd03e86cff57ed.jpg
+          meta: 2024 · Curtin University
+          caption: Teaching and learning awards ceremony
+        - image: 865013842b37dee1c36ac75a56e01ad9.jpg
+          meta: Conference presentation
+          caption: Presenting research on customer carbon emissions and supplier trade credit
+        - image: 0e89417a497c5784635d021cf60e2bfc.jpg
+          meta: AFAANZ Conference 2024
+          caption: Speaking on teaching philosophy and practice
+      button:
+        text: More awards & photos
+        url: /awards/
+    design:
+      feature_first: true
+      bg: cream
+
   - block: jc-cta
     content:
       eyebrow: Now recruiting
