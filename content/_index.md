@@ -104,7 +104,7 @@ sections:
           caption: Panellist at the AFAANZ annual conference
         - image: aab9f1b5cfd04a9bb2fd45008cb44aa6.png
           meta: 2024 · Curtin University
-          caption: Research Output of the Year Award, Faculty of Business and Law
+          caption: Research Output of the Year Award (for 2023 research output), Faculty of Business and Law
         - image: 83870bcf393d2fe4b8fd03e86cff57ed.jpg
           meta: 2024 · Curtin University
           caption: Teaching and learning awards ceremony
