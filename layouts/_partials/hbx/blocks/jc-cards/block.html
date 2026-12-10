@@ -4,7 +4,7 @@
   <div class="jc-grid jc-cols-{{ $d.columns | default 3 }}">
     {{ range $i, $it := $c.items }}
     <div class="jc-card{{ if $d.accent }} jc-accent{{ end }}{{ if $it.image }} jc-has-img{{ end }}">
-      {{ with $it.image }}{{ with resources.Get (printf "media/%s" .) }}{{ $t := .Fill "720x420 Top webp q82" }}<img class="jc-card-img" src="{{ $t.RelPermalink }}" alt="" loading="lazy" width="720" height="420">{{ end }}{{ end }}
+      {{ with $it.image }}{{ with resources.Get (printf "media/%s" .) }}{{ $t := .Fill "720x420 Top webp q82" }}{{ $big := . }}{{ if gt .Width 1800 }}{{ $big = .Resize "1800x webp q88" }}{{ end }}<button type="button" class="jc-card-zoom" onclick="jcCardZoom('{{ $big.RelPermalink }}', this.closest('.jc-card').querySelector('h3') ? this.closest('.jc-card').querySelector('h3').innerText : '')" aria-label="View full image"><img class="jc-card-img" src="{{ $t.RelPermalink }}" alt="{{ $it.title }}" loading="lazy" width="720" height="420"><span class="jc-zoom-hint">⤢ View</span></button>{{ end }}{{ end }}
       {{ if $d.numbered }}<div class="jc-card-num">{{ printf "%02d" (add $i 1) }}</div>
       {{ else }}{{ with $it.icon }}<div class="jc-card-ico">{{ partial "jc/icon" . }}</div>{{ end }}{{ end }}
       {{ with $it.meta }}<div class="jc-meta">{{ . }}</div>{{ end }}
@@ -18,3 +18,20 @@
   {{ with $c.button }}<div style="margin-top:2rem;text-align:{{ if $d.center }}center{{ else }}left{{ end }}"><a class="jc-btn jc-btn-line" href="{{ .url | relURL }}">{{ .text }} →</a></div>{{ end }}
 {{ partial "jc/section_close" . }}
 <style>.jc-card.jc-has-img { padding-top: 0; overflow: hidden; } .jc-card-img { display: block; width: calc(100% + 3.2rem); max-width: none; margin: 0 -1.6rem 1.2rem; aspect-ratio: 12/7; object-fit: cover; border-bottom: 1px solid var(--jc-line); } .jc-card .jc-text ul { list-style: disc; } .jc-card .jc-text li::marker { color: var(--jc-gold); }</style>
+<style>.jc-card-zoom { display: block; position: relative; width: calc(100% + 3.2rem); margin: 0 -1.6rem 1.2rem; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.jc-card-zoom .jc-card-img { width: 100%; margin: 0; }
+.jc-zoom-hint { position: absolute; right: 10px; bottom: 10px; background: rgba(11,31,58,.85); color: #e9d9ad; font: 600 .78rem/1 var(--jc-sans); padding: .45rem .65rem; border-radius: 999px; opacity: .9; }
+.jc-card-zoom:hover .jc-zoom-hint { opacity: 1; background: var(--jc-gold); color: var(--jc-navy); }
+.jc-cz { border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 94vh; margin: auto; position: fixed; inset: 0; width: fit-content; height: fit-content; overflow: visible; }
+.jc-cz::backdrop { background: rgba(6,14,28,.9); }
+.jc-cz img { max-width: 94vw; max-height: 84vh; display: block; margin: 0 auto; border-radius: 8px; background: #fff; }
+.jc-cz p { color: #e8edf5; text-align: center; margin: .8rem 0 0; font-family: var(--jc-sans); }
+.jc-cz button { position: fixed; top: 16px; right: 20px; background: var(--jc-gold); color: var(--jc-navy); border: 0; border-radius: 999px; width: 40px; height: 40px; font: 700 20px/1 sans-serif; cursor: pointer; }
+</style>
+<script>
+window.jcCardZoom = window.jcCardZoom || function (src, cap) {
+  var d = document.getElementById('jc-cz');
+  if (!d) { d = document.createElement('dialog'); d.id = 'jc-cz'; d.className = 'jc-cz'; d.innerHTML = '<button type="button" aria-label="Close">×</button><img alt=""><p></p>'; d.addEventListener('click', function () { d.close(); }); document.body.appendChild(d); }
+  d.querySelector('img').src = src; d.querySelector('p').textContent = cap; d.showModal();
+};
+</script>
