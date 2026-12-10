@@ -1,0 +1,95 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: June Cao
+  given: June
+  family: Cao
+  alternate: ''
+  pronunciation: ''
+  pronouns: ''
+postnominals:
+  - PhD
+  - CPA
+  - CA ANZ
+  - FHEA
+role: Associate Professor in Accounting
+bio: |
+  June Cao is an Associate Professor in Accounting at Southampton Business School,
+  University of Southampton, and research lead of the Centre of Excellence in
+  Sustainability Accounting and Reporting (CESAR). Her research spans carbon
+  accounting, green supply and value chain management, corporate green capabilities,
+  integrated reporting and assurance, and new institutional accounting research.
+
+affiliations:
+  - name: Southampton Business School, University of Southampton
+    url: https://www.southampton.ac.uk/people/66bkpm/doctor-june-cao
+
+links:
+  - icon: at-symbol
+    url: mailto:j.cao@soton.ac.uk
+    label: Email
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=nBKnPvEAAAAJ
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-2981-4174
+    label: ORCID
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/june-cao-9703121b5/
+    label: LinkedIn
+  - icon: hero/building-library
+    url: https://www.southampton.ac.uk/people/66bkpm/doctor-june-cao
+    label: University profile
+
+interests:
+  - Carbon accounting
+  - Green supply and value chain management
+  - Corporate dynamic green capabilities
+  - Integrated reporting and assurance
+  - New institutional accounting research
+
+awards:
+  - title: Dean's Award for Outstanding Contribution to Research (Winner)
+    awarder: Southampton Business School
+    date: "2026-06-01"
+    icon: hero/trophy
+  - title: Jiangxi Province 31st Social Science Outstanding Achievement Award
+    awarder: Jiangxi Province, China
+    date: "2025-06-01"
+    icon: hero/trophy
+  - title: SSRN Top Ten Downloads
+    awarder: SSRN
+    date: "2025-01-01"
+    summary: Also in 2024.
+    icon: hero/star
+  - title: Faculty Research Output of the Year
+    awarder: Faculty of Business and Law
+    date: "2024-06-01"
+    icon: hero/trophy
+  - title: University Outstanding Contribution to Learning and Teaching Award
+    awarder: University award
+    date: "2024-06-01"
+    icon: hero/academic-cap
+  - title: Faculty New Researcher of the Year
+    awarder: Faculty of Business and Law
+    date: "2023-06-01"
+    summary: Highly commended in 2021.
+    icon: hero/trophy
+  - title: Best Paper Award
+    awarder: ACIEK-IMIP International Conference
+    date: "2023-06-01"
+    icon: hero/document-text
+  - title: Best Paper Award, Corporate Governance Stream
+    awarder: AFAANZ Conference
+    date: "2022-07-01"
+    icon: hero/document-text
+  - title: University Teaching Excellence Award
+    awarder: University award
+    date: "2022-06-01"
+    icon: hero/academic-cap
+  - title: Certificates of Appreciation (100% student CPA exam pass rate)
+    awarder: CPA Australia
+    date: "2023-01-01"
+    summary: Awarded four years running, 2020 to 2023.
+    icon: hero/academic-cap
