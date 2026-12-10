@@ -1,0 +1,8 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  {{ partial "jc/head" (dict "content" (dict "eyebrow" $c.eyebrow "title" $c.title) "center" false) }}
+  <div class="jc-split">
+    <div class="jc-panel jc-prose">{{ with $c.panel_title }}<h3>{{ . }}</h3>{{ end }}{{ $c.body | markdownify }}</div>
+    <div class="jc-facts">{{ range $c.facts }}<div class="jc-fact"><h4>{{ .title }}</h4><ul>{{ range .items }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>{{ end }}</div>
+  </div>
+{{ partial "jc/section_close" . }}

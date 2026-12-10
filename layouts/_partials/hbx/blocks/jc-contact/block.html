@@ -1,0 +1,10 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  {{ partial "jc/head" (dict "content" $c "center" false) }}
+  <div class="jc-split">
+    <div class="jc-panel">
+      {{ range $c.rows }}<div class="jc-contact-row"><div class="jc-card-ico">{{ partial "jc/icon" .icon }}</div><div><h4>{{ .label }}</h4><div>{{ .value | markdownify }}</div></div></div>{{ end }}
+    </div>
+    <div class="jc-facts">{{ range $c.facts }}<div class="jc-fact"><h4>{{ .title }}</h4><ul>{{ range .items }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>{{ end }}</div>
+  </div>
+{{ partial "jc/section_close" . }}

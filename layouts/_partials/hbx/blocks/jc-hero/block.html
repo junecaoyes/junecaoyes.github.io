@@ -1,0 +1,26 @@
+{{ $c := .wcBlock.content }}
+{{ $profile := partial "functions/get_author_profile" ($c.username | default "me") }}
+<div class="jc-hero"><div class="jc-wrap">
+  <div class="jc-hero-grid">
+    <div>
+      {{ with $c.eyebrow }}<div class="jc-eyebrow">{{ . }}</div>{{ end }}
+      <h1>{{ $c.name | default $profile.name.display }}</h1>
+      {{ with $c.role }}<p class="jc-role">{{ . }}</p>{{ end }}
+      {{ with $c.org }}<p class="jc-org">{{ . }}</p>{{ end }}
+      {{ with $c.text }}<div class="jc-hero-text jc-prose">{{ . | markdownify }}</div>{{ end }}
+      <div class="jc-btns">
+        {{ range $i, $b := $c.buttons }}<a class="jc-btn {{ if eq $i 0 }}jc-btn-gold{{ else }}jc-btn-ghost{{ end }}" href="{{ $b.url | relURL }}">{{ $b.text }}</a>{{ end }}
+      </div>
+      <div class="jc-social">
+        {{ range $profile.links }}<a href="{{ .url }}" title="{{ .label }}" aria-label="{{ .label }}" target="{{ if hasPrefix .url "http" }}_blank{{ end }}" rel="noopener">{{ partial "functions/get_icon" (dict "name" .icon "attributes" "") }}</a>{{ end }}
+      </div>
+    </div>
+    <div class="jc-photo-card">
+      {{ with $profile.avatar }}{{ $img := .Fill "640x640 Center webp q88" }}<img src="{{ $img.RelPermalink }}" alt="{{ $profile.name.display }}" width="640" height="640">{{ end }}
+      {{ with $c.badge }}<div class="jc-badge">{{ . | markdownify }}</div>{{ end }}
+    </div>
+  </div>
+  {{ with $c.stats }}
+  <div class="jc-stats">{{ range . }}<div class="jc-stat"><b>{{ .value }}</b><span>{{ .label }}</span></div>{{ end }}</div>
+  {{ end }}
+</div></div>

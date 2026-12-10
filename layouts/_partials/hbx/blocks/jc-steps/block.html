@@ -1,0 +1,5 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  {{ partial "jc/head" (dict "content" $c "center" $d.center) }}
+  <div class="jc-steps">{{ range $c.items }}<div class="jc-step"><h4>{{ .title }}</h4><p>{{ .text | markdownify }}</p></div>{{ end }}</div>
+{{ partial "jc/section_close" . }}

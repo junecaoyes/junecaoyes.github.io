@@ -1,0 +1,12 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  {{ partial "jc/head" (dict "content" $c "center" $d.center) }}
+  <div class="jc-timeline">
+    {{ range $c.items }}<div class="jc-tl-item">
+      {{ with .period }}<div class="jc-period">{{ . }}</div>{{ end }}
+      <h4>{{ .title | markdownify }}</h4>
+      {{ with .org }}<div class="jc-org2">{{ . | markdownify }}</div>{{ end }}
+      {{ with .text }}<p>{{ . | markdownify }}</p>{{ end }}
+    </div>{{ end }}
+  </div>
+{{ partial "jc/section_close" . }}

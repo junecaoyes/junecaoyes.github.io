@@ -1,0 +1,2 @@
+{{- $d := .design | default dict -}}
+<div class="jc-section {{ printf "jc-bg-%s" ($d.bg | default "white") }}{{ if $d.tight }} jc-tight{{ end }}"><div class="jc-wrap">

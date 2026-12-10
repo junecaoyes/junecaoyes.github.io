@@ -1,0 +1,18 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  {{ partial "jc/head" (dict "content" $c "center" $d.center) }}
+  <div class="jc-grid jc-cols-{{ $d.columns | default 3 }}">
+    {{ range $i, $it := $c.items }}
+    <div class="jc-card{{ if $d.accent }} jc-accent{{ end }}">
+      {{ if $d.numbered }}<div class="jc-card-num">{{ printf "%02d" (add $i 1) }}</div>
+      {{ else }}{{ with $it.icon }}<div class="jc-card-ico">{{ partial "jc/icon" . }}</div>{{ end }}{{ end }}
+      {{ with $it.meta }}<div class="jc-meta">{{ . }}</div>{{ end }}
+      {{ with $it.title }}<h3>{{ . | markdownify }}</h3>{{ end }}
+      {{ with $it.text }}<div class="jc-text">{{ . | markdownify }}</div>{{ end }}
+      {{ with $it.tags }}<div class="jc-tags">{{ range . }}<span class="jc-tag">{{ . }}</span>{{ end }}</div>{{ end }}
+      {{ with $it.link }}<a class="jc-link" href="{{ .url | relURL }}">{{ .text }} →</a>{{ end }}
+    </div>
+    {{ end }}
+  </div>
+  {{ with $c.button }}<div style="margin-top:2rem;text-align:{{ if $d.center }}center{{ else }}left{{ end }}"><a class="jc-btn jc-btn-line" href="{{ .url | relURL }}">{{ .text }} →</a></div>{{ end }}
+{{ partial "jc/section_close" . }}

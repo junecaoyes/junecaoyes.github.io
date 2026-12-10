@@ -1,0 +1,12 @@
+{{ $p := . }}
+{{ $doi := "" }}{{ with $p.Params.hugoblox }}{{ with .ids }}{{ $doi = .doi }}{{ end }}{{ end }}
+{{ $journal := "" }}{{ with findRESubmatch `\*([^*]+)\*` ($p.Params.publication | default "") 1 }}{{ $journal = index (index . 0) 1 }}{{ end }}
+<article class="jc-pub">
+  <div class="jc-pub-top"><div class="jc-journal">{{ $journal }}</div><div class="jc-year">{{ $p.Date.Format "2006" }}</div></div>
+  <h4><a href="{{ if $doi }}https://doi.org/{{ $doi }}{{ else }}{{ $p.RelPermalink }}{{ end }}" {{ if $doi }}target="_blank" rel="noopener"{{ end }}>{{ $p.Title }}</a></h4>
+  <div class="jc-authors">{{ range $i, $a := $p.Params.authors }}{{ if $i }}, {{ end }}{{ if eq $a "me" }}<b>June Cao</b>{{ else }}{{ $a }}{{ end }}{{ end }}</div>
+  <div class="jc-pub-links">
+    {{ if $doi }}<a href="https://doi.org/{{ $doi }}" target="_blank" rel="noopener">DOI</a>{{ end }}
+    <a href="{{ $p.RelPermalink }}">Details &amp; cite</a>
+  </div>
+</article>

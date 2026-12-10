@@ -1,0 +1,20 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ $pages := where site.RegularPages "Section" "publications" }}
+{{ if $c.featured_only }}{{ $pages = where $pages "Params.featured" true }}{{ end }}
+{{ $pages = $pages.ByDate.Reverse }}
+{{ with $c.count }}{{ $pages = first . $pages }}{{ end }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  {{ partial "jc/head" (dict "content" $c "center" $d.center) }}
+  {{ if $c.search }}<div class="jc-pub-filter"><input id="jc-q" type="search" placeholder="Search {{ len $pages }} publications by title, journal or co-author…" oninput="(function(q){q=q.toLowerCase();document.querySelectorAll('.jc-pub').forEach(function(e){e.style.display=e.innerText.toLowerCase().indexOf(q)>-1?'':'none'});document.querySelectorAll('.jc-year-block').forEach(function(b){var v=[].some.call(b.querySelectorAll('.jc-pub'),function(e){return e.style.display!=='none'});b.style.display=v?'':'none'})})(this.value)"></div>{{ end }}
+  {{ if $c.group_by_year }}
+    {{ range $pages.GroupByDate "2006" }}
+      <div class="jc-year-block">
+        <div class="jc-year-head"><h3>{{ .Key }}</h3><span></span><em>{{ len .Pages }} {{ if eq (len .Pages) 1 }}paper{{ else }}papers{{ end }}</em></div>
+        <div class="jc-pubs">{{ range .Pages }}{{ partial "jc/pubcard.html" . }}{{ end }}</div>
+      </div>
+    {{ end }}
+  {{ else }}
+    <div class="jc-pubs jc-cols-{{ $d.columns | default 1 }}">{{ range $pages }}{{ partial "jc/pubcard.html" . }}{{ end }}</div>
+  {{ end }}
+  {{ with $c.button }}<div style="margin-top:2rem;text-align:{{ if $d.center }}center{{ else }}left{{ end }}"><a class="jc-btn jc-btn-line" href="{{ .url | relURL }}">{{ .text }} →</a></div>{{ end }}
+{{ partial "jc/section_close" . }}

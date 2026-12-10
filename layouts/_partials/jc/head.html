@@ -1,0 +1,8 @@
+{{- $c := .content -}}
+{{- if or $c.title $c.eyebrow $c.text -}}
+<div class="jc-head{{ if .center }} jc-center{{ end }}">
+  {{ with $c.eyebrow }}<div class="jc-eyebrow">{{ . }}</div>{{ end }}
+  {{ with $c.title }}<h2 class="jc-h2">{{ . | markdownify }}</h2>{{ end }}
+  {{ with $c.text }}<p class="jc-lead">{{ . | markdownify }}</p>{{ end }}
+</div>
+{{- end -}}

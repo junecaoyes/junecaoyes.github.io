@@ -1,0 +1,2 @@
+{{- $name := . -}}{{- if not (in $name "/") }}{{ $name = printf "hero/%s" $name }}{{ end -}}
+{{- partial "functions/get_icon" (dict "name" $name "attributes" "class=\"jc-ico\"") -}}

@@ -1,0 +1,7 @@
+{{ $c := .wcBlock.content }}
+<div class="jc-pagehead"><div class="jc-wrap">
+  {{ with $c.eyebrow }}<div class="jc-eyebrow">{{ . }}</div>{{ end }}
+  <h1>{{ $c.title }}</h1>
+  {{ with $c.text }}<p>{{ . | markdownify }}</p>{{ end }}
+  <div class="jc-crumb"><a href="{{ "/" | relURL }}">Home</a> &nbsp;/&nbsp; {{ $c.title }}</div>
+</div></div>

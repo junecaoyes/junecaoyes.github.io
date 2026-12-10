@@ -1,0 +1,7 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  <div class="jc-cta">
+    <div>{{ with $c.eyebrow }}<div class="jc-eyebrow">{{ . }}</div>{{ end }}<h3>{{ $c.title }}</h3>{{ with $c.text }}<p>{{ . | markdownify }}</p>{{ end }}</div>
+    <div class="jc-btns">{{ range $i, $b := $c.buttons }}<a class="jc-btn {{ if eq $i 0 }}jc-btn-gold{{ else }}jc-btn-ghost{{ end }}" href="{{ $b.url | relURL }}">{{ $b.text }}</a>{{ end }}</div>
+  </div>
+{{ partial "jc/section_close" . }}
