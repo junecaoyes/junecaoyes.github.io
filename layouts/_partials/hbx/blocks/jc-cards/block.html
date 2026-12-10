@@ -3,7 +3,8 @@
   {{ partial "jc/head" (dict "content" $c "center" $d.center) }}
   <div class="jc-grid jc-cols-{{ $d.columns | default 3 }}">
     {{ range $i, $it := $c.items }}
-    <div class="jc-card{{ if $d.accent }} jc-accent{{ end }}">
+    <div class="jc-card{{ if $d.accent }} jc-accent{{ end }}{{ if $it.image }} jc-has-img{{ end }}">
+      {{ with $it.image }}{{ with resources.Get (printf "media/%s" .) }}{{ $t := .Fill "720x420 Top webp q82" }}<img class="jc-card-img" src="{{ $t.RelPermalink }}" alt="" loading="lazy" width="720" height="420">{{ end }}{{ end }}
       {{ if $d.numbered }}<div class="jc-card-num">{{ printf "%02d" (add $i 1) }}</div>
       {{ else }}{{ with $it.icon }}<div class="jc-card-ico">{{ partial "jc/icon" . }}</div>{{ end }}{{ end }}
       {{ with $it.meta }}<div class="jc-meta">{{ . }}</div>{{ end }}
@@ -16,3 +17,4 @@
   </div>
   {{ with $c.button }}<div style="margin-top:2rem;text-align:{{ if $d.center }}center{{ else }}left{{ end }}"><a class="jc-btn jc-btn-line" href="{{ .url | relURL }}">{{ .text }} →</a></div>{{ end }}
 {{ partial "jc/section_close" . }}
+<style>.jc-card.jc-has-img { padding-top: 0; overflow: hidden; } .jc-card-img { display: block; width: calc(100% + 3.2rem); max-width: none; margin: 0 -1.6rem 1.2rem; aspect-ratio: 12/7; object-fit: cover; border-bottom: 1px solid var(--jc-line); } .jc-card .jc-text ul { list-style: disc; } .jc-card .jc-text li::marker { color: var(--jc-gold); }</style>

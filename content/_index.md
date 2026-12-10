@@ -23,14 +23,14 @@ sections:
         - text: Prospective PhD students
           url: /phd/
       stats:
-        - value: "45+"
-          label: Peer-reviewed journal articles
-        - value: "93%"
-          label: Of research in ABS 4 / ABDC A* / A / Q1 journals
-        - value: "9"
+        - value: "59"
+          label: Publications, 94% as lead author
+        - value: "46"
+          label: In ABS 4* / ABDC A* / A / Q1 journals
+        - value: "10"
           label: Editorial board and editor roles
-        - value: "42+"
-          label: International journals reviewed for
+        - value: "A$256k+"
+          label: Research grants secured
 
   - block: jc-cards
     content:
@@ -85,7 +85,7 @@ sections:
         - icon: academic-cap
           meta: '2024'
           title: Outstanding Contribution to Learning & Teaching
-          text: University award recognising teaching excellence.
+          text: Curtin University.
       button:
         text: All awards
         url: /awards/

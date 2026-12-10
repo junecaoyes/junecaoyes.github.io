@@ -1,6 +1,7 @@
 ---
 title: "Constructing social licence to operate through digital platforms in the Asian culture context"
 authors:
+  - "Y. Li"
   - "me"
 date: "2026-01-01T00:00:00Z"
 publishDate: "2026-01-01T00:00:00Z"

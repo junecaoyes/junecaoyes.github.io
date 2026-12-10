@@ -1,0 +1,15 @@
+{{ $c := .wcBlock.content }}{{ $d := .wcBlock.design | default dict }}
+{{ partial "jc/section_open" (dict "design" $d) }}
+  {{ partial "jc/head" (dict "content" $c "center" $d.center) }}
+  <div class="jc-kpis">{{ range $c.items }}<div class="jc-kpi"><b>{{ .value }}</b><span>{{ .label | markdownify }}</span></div>{{ end }}</div>
+{{ partial "jc/section_close" . }}
+<style>
+.jc-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.jc-kpi { background: #fff; border: 1px solid var(--jc-line); border-top: 3px solid var(--jc-gold); border-radius: var(--jc-radius); padding: 1.4rem 1.5rem; box-shadow: var(--jc-shadow); }
+.jc-kpi b { display: block; font: 700 2.2rem/1 var(--jc-serif); color: var(--jc-navy); margin-bottom: .5rem; }
+.jc-kpi span { color: var(--jc-muted); font-size: .95rem; line-height: 1.45; display: block; }
+.jc-bg-navy .jc-kpi { background: var(--jc-navy-2); border-color: rgba(255,255,255,.08); border-top-color: var(--jc-gold); box-shadow: none; }
+.jc-bg-navy .jc-kpi b { color: var(--jc-gold); }
+.jc-bg-navy .jc-kpi span { color: #b9c4d6; }
+@media (max-width: 860px) { .jc-kpis { grid-template-columns: repeat(2, 1fr); } }
+</style>

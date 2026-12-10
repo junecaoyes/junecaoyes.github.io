@@ -15,11 +15,11 @@ sections:
       body: |-
         Dr June Cao is an Associate Professor in Accounting at the University of Southampton. At Southampton Business School she is **Research Lead of the Centre of Excellence in Sustainability Accounting and Reporting (CESAR)** and **Programme Lead of the MSc Accounting and Management, MSc International Accounting and Accountability and MSc International Accounting and Corporate Governance**. She is a member of CPA Australia and CA ANZ, a Fellow of the Higher Education Academy (FHEA) and a GRI-certified sustainability professional.
 
-        Her research covers carbon accounting, green supply and value chain management, corporate dynamic green capabilities, integrated reporting and assurance, and new institutional accounting research. She uses advanced empirical methods to study global problems from multidisciplinary perspectives, and more than 93% of her work appears in ABS 4* / ABDC A* / A / Q1 journals, including the *Journal of Corporate Finance*, *British Journal of Management*, *The British Accounting Review*, *Journal of Economic Behavior & Organization*, *Energy Economics*, *Journal of Financial Stability* and *Abacus*.
+        Her research covers carbon accounting, green supply and value chain management, corporate dynamic green capabilities, integrated reporting and assurance, and new institutional accounting research, and speaks directly to the UN SDGs, standard setters, governments and regulators on carbon reduction and net-zero strategies. She has **59 publications, 46 of them in ABS 4* / ABDC A* / A / Q1 journals**, and is lead author on 94% of them, with outlets including the *Journal of Corporate Finance*, *British Journal of Management*, *The British Accounting Review*, *Journal of Economic Behavior & Organization*, *Energy Economics*, *Journal of Financial Stability* and *Abacus*.
 
-        Her teaching is technology-based and embeds the UN Sustainable Development Goals, preparing students as reflective practitioners and industry-ready global citizens.
+        Before joining Southampton she taught at Curtin University in Australia, where she became the first Fellow of the Higher Education Academy in the accounting discipline, and earlier at Macquarie University. Her teaching is technology-based and SDG-embedded, and has been recognised with university, national-level and professional-body awards.
 
-        She has secured research grants in Australia, China, Indonesia and the UK, and her research and teaching have been recognised with numerous university, faculty and professional awards.
+        She has secured over AUD 256,000 in research grants in the UK, Australia, China and Indonesia, serves on the editorial boards of leading accounting journals, and is an active PhD supervisor.
       facts:
         - title: Qualifications
           items:
@@ -30,28 +30,38 @@ sections:
             - GRI Certified Sustainability Professional (2025)
         - title: Memberships
           items:
-            - CPA Australia
-            - Chartered Accountants Australia and New Zealand
-            - AFAANZ Technical Committee
-            - Accredited FHEA mentor and assessor
+            - AFAANZ (Lead, Technical Committee)
+            - European Accounting Association
+            - American Accounting Association
+            - FIRN · CAPANA · ECRSN
 
   - block: jc-timeline
     content:
-      eyebrow: Current roles
+      eyebrow: Roles
       title: Positions & leadership
       items:
         - period: Current
           title: Associate Professor in Accounting
           org: Southampton Business School, University of Southampton
-        - period: Current
+        - period: '2025 – present'
           title: Research Lead
           org: Centre of Excellence in Sustainability Accounting and Reporting (CESAR)
         - period: Current
           title: Programme Lead
           org: MSc Accounting and Management · MSc International Accounting and Accountability · MSc International Accounting and Corporate Governance
-        - period: Current
-          title: Chair, Emerging Markets Track, and Mentor for PhDs/ECRs
+        - period: '2025 – present'
+          title: Chair, Emerging Markets Track, and Doctoral Colloquium Mentor
           org: European Academy of Management (EURAM)
+        - period: '2023 – present'
+          title: Lead, Technical Committee
+          org: Accounting and Finance Association of Australia and New Zealand (AFAANZ)
+        - period: '2020 – 2024'
+          title: Unit Coordinator and researcher
+          org: School of Accounting, Economics and Finance, Curtin University, Australia
+          text: Full Fellow of Curtin Academy; Secretary of the Curtin Early and Mid-Career Researcher Network; Research Data Champion.
+        - period: '2018 – 2019'
+          title: Teaching
+          org: Macquarie University, Sydney
     design:
       bg: cream
 
